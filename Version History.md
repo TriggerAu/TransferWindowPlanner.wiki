@@ -1,3 +1,8 @@
+Version 1.0.1.0		-	KSP Version: 0.24.2
+- Fixed Framerate Issue (Issue #17)
+- Updated links and version code
+- Added Extra details to Copy
+
 Version 1.0.0.0		-	KSP Version: 0.24.2
 - First Public Release
 - In-Game Lambert solver to display dV required for a transfer
